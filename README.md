@@ -1,46 +1,33 @@
-# Houssine Belbaz — Portfolio
+# Houssine Belbaz — Digital exhibition
 
-Portfolio personnel premium, responsive et multilingue (français, anglais et arabe) construit avec React 18, Vite, TypeScript, Tailwind CSS, Framer Motion et react-i18next.
+A personal portfolio built around real websites, business applications and automation work. React 18, TypeScript, Vite, Tailwind CSS, GSAP/ScrollTrigger and Lenis. French, English, German and Arabic/RTL.
 
-## Lancer le projet
+## Run locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Vite affiche ensuite l’adresse locale du site, généralement `http://localhost:5173`.
-
-## Construire la version de production
+Open the URL printed by Vite, normally `http://localhost:5173/`.
 
 ```bash
+npm run lint
 npm run build
 npm run preview
 ```
 
-Le dossier `dist/` généré peut être déployé sur Vercel, Netlify ou GitHub Pages. La base Vite est relative (`./`) pour fonctionner également dans un sous-dossier GitHub Pages.
+The build includes TypeScript validation and writes `dist/`. Vite serves from `/`. Nothing is deployed by these commands.
 
-## Modifier le contenu et les traductions
+## Content
 
-Tous les textes sont centralisés ici :
+- `src/exhibition/projects.ts`: the six project chapters, real screenshots, themes, descriptions and optional website URLs.
+- `src/exhibition/copy.ts`: new interface copy in four languages.
+- `src/locales/`: preserved biographical information, experience, skills, education, certifications, language levels and contact form labels.
+- `public/images/work/`: new website captures and application captures with demonstration data.
+- `public/images/diplomas/`: existing redacted diploma images.
+- `public/cv/`: existing French and English PDFs.
 
-- `src/locales/fr.json`
-- `src/locales/en.json`
-- `src/locales/ar.json`
+The contact form keeps its existing FormSubmit action. Local verification does not send a message.
 
-Conservez les mêmes clés dans les trois fichiers. Le passage à l’arabe applique automatiquement `dir="rtl"` à tout le document.
-
-## CV
-
-Les fichiers téléchargeables se trouvent dans `public/cv/`. Le site utilise la version française en FR et la version anglaise en EN/AR.
-
-## Formulaire de contact
-
-Le formulaire utilise FormSubmit et envoie les messages vers `belbaz.houssine@gmail.com`. Lors du premier envoi, FormSubmit adresse un e-mail d’activation à cette boîte. Il faut cliquer sur le lien reçu une seule fois pour activer les envois.
-
-## Commandes
-
-- `npm run dev` : serveur de développement
-- `npm run build` : vérification TypeScript et build optimisé
-- `npm run lint` : analyse ESLint
-- `npm run preview` : aperçu local de la version de production
+See [REBUILD.md](REBUILD.md) for architecture, motion controls, responsive behavior and recovery instructions. See [ASSET-NOTES.md](ASSET-NOTES.md) for screenshot provenance and demonstration data, and [design-qa.md](design-qa.md) for verification.

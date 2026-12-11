@@ -37,10 +37,22 @@
     "visualData": "Reliable data",
     "visualAutomation": "Automated flows",
     "stats": [
-      { "value": "4", "label": "featured projects" },
-      { "value": "3", "label": "layers covered" },
-      { "value": "100%", "label": "solution focused" }
-    ]
+      {
+        "value": "4",
+        "label": "featured projects"
+      },
+      {
+        "value": "3",
+        "label": "layers covered"
+      },
+      {
+        "value": "100%",
+        "label": "solution focused"
+      }
+    ],
+    "cyberPortrait": "Cyber mode",
+    "portraitHint": "Scroll to shift perspective",
+    "realPortrait": "Portrait"
   },
   "about": {
     "label": "About",
@@ -48,9 +60,21 @@
     "description": "I’m a results-driven Full-Stack Developer building and maintaining applications that simplify daily operations. My approach connects a clear interface, solid back-end architecture and well-structured data.",
     "body": "Comfortable in Agile/Scrum environments, I work with teams to understand requirements, deliver useful features and continuously improve product stability.",
     "cards": [
-      { "number": "01", "title": "Product", "description": "Turn a business need into a simple, functional user journey." },
-      { "number": "02", "title": "Engineering", "description": "Build maintainable interfaces, APIs and data models." },
-      { "number": "03", "title": "Delivery", "description": "Automate, test and deploy with consistent attention to quality." }
+      {
+        "number": "01",
+        "title": "Product",
+        "description": "Turn a business need into a simple, functional user journey."
+      },
+      {
+        "number": "02",
+        "title": "Engineering",
+        "description": "Build maintainable interfaces, APIs and data models."
+      },
+      {
+        "number": "03",
+        "title": "Delivery",
+        "description": "Automate, test and deploy with consistent attention to quality."
+      }
     ]
   },
   "skills": {
@@ -58,12 +82,79 @@
     "title": "The technology behind complete products.",
     "description": "A technical foundation covering the entire development cycle, from user experience to deployment.",
     "groups": [
-      { "key": "frontend", "title": "Front-end", "description": "Modern, responsive interfaces", "items": ["React.js", "JavaScript ES6+", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap"] },
-      { "key": "backend", "title": "Back-end", "description": "Reliable services and structured APIs", "items": ["PHP", "Laravel", "Node.js", "Express.js", "Java", "Spring Boot", "REST APIs"] },
-      { "key": "database", "title": "Databases", "description": "Structured data and fast queries", "items": ["MySQL", "Database management", "Query optimization"] },
-      { "key": "devops", "title": "DevOps & tools", "description": "A controlled delivery workflow", "items": ["Git", "Docker", "CI/CD", "Postman", "Cloudflare", "Domain management"] },
-      { "key": "automation", "title": "Automation & Web", "description": "Smoother day-to-day operations", "items": ["n8n", "WordPress", "Elementor", "Google Analytics 4", "SEO"] },
-      { "key": "methods", "title": "Methods", "description": "Effective collaboration", "items": ["Agile / Scrum", "Problem-solving", "Collaboration", "Adaptability"] }
+      {
+        "key": "frontend",
+        "title": "Front-end",
+        "description": "Modern, responsive interfaces",
+        "items": [
+          "React.js",
+          "JavaScript ES6+",
+          "HTML5",
+          "CSS3",
+          "Tailwind CSS",
+          "Bootstrap"
+        ]
+      },
+      {
+        "key": "backend",
+        "title": "Back-end",
+        "description": "Reliable services and structured APIs",
+        "items": [
+          "PHP",
+          "Laravel",
+          "Node.js",
+          "Express.js",
+          "Java",
+          "Spring Boot",
+          "REST APIs"
+        ]
+      },
+      {
+        "key": "database",
+        "title": "Databases",
+        "description": "Structured data and fast queries",
+        "items": [
+          "MySQL",
+          "Database management",
+          "Query optimization"
+        ]
+      },
+      {
+        "key": "devops",
+        "title": "DevOps & tools",
+        "description": "A controlled delivery workflow",
+        "items": [
+          "Git",
+          "Docker",
+          "CI/CD",
+          "Postman",
+          "Cloudflare",
+          "Domain management"
+        ]
+      },
+      {
+        "key": "automation",
+        "title": "Automation & Web",
+        "description": "Smoother day-to-day operations",
+        "items": [
+          "n8n",
+          "WordPress",
+          "Elementor",
+          "Google Analytics 4",
+          "SEO"
+        ]
+      },
+      {
+        "key": "methods",
+        "title": "Methods",
+        "description": "Effective collaboration",
+        "items": [
+          "Agile / Scrum",
+          "Problem-solving",
+          "Collaboration",
+          "Adaptability"
+        ]
+      }
     ]
   },
   "experience": {
@@ -114,9 +205,22 @@
         "type": "Sales & opportunity management",
         "description": "A CRM platform that brings sales tracking and user communication together in one coherent experience.",
         "badge": "Professional product",
-        "imageAlts": ["Sales dashboard of the ARZ CRM platform", "Secure WhatsApp messaging module of the ARZ CRM platform"],
-        "features": ["Decision dashboard", "Sales pipeline", "Messaging & chatbot", "Activity tracking pages"],
-        "tech": ["React.js", "Laravel", "Express.js", "MySQL"]
+        "imageAlts": [
+          "Sales dashboard of the ARZ CRM platform",
+          "Secure WhatsApp messaging module of the ARZ CRM platform"
+        ],
+        "features": [
+          "Decision dashboard",
+          "Sales pipeline",
+          "Messaging & chatbot",
+          "Activity tracking pages"
+        ],
+        "tech": [
+          "React.js",
+          "Laravel",
+          "Express.js",
+          "MySQL"
+        ]
       },
       {
         "number": "02",
@@ -124,9 +228,21 @@
         "type": "Internal operations & teams",
         "description": "An internal workspace that brings together tasks, communication and day-to-day company operations.",
         "badge": "Professional product",
-        "imageAlts": ["Operations dashboard of the Think OS internal platform"],
-        "features": ["Task assignment & tracking", "Messaging & chatbot", "Human resources management", "Shared calendar"],
-        "tech": ["React.js", "Laravel", "Express.js", "MySQL"]
+        "imageAlts": [
+          "Operations dashboard of the Think OS internal platform"
+        ],
+        "features": [
+          "Task assignment & tracking",
+          "Messaging & chatbot",
+          "Human resources management",
+          "Shared calendar"
+        ],
+        "tech": [
+          "React.js",
+          "Laravel",
+          "Express.js",
+          "MySQL"
+        ]
       },
       {
         "number": "03",
@@ -134,19 +250,43 @@
         "type": "Editorial agent & automation",
         "description": "An AI agent orchestrated with n8n that turns a brief into a complete content pack, from research through quality control and delivery to Google Drive.",
         "badge": "AI agent",
-        "imageAlts": ["Complete AI Content Agent workflow architecture", "List of n8n workflows powering the AI Content Agent editorial system"],
-        "features": ["Research & source validation", "Article and visual generation", "LinkedIn & Instagram content", "Quality control & Drive export"],
-        "tech": ["n8n", "AI Agents", "Google Drive", "LinkedIn", "Instagram"]
+        "imageAlts": [
+          "Complete AI Content Agent workflow architecture",
+          "List of n8n workflows powering the AI Content Agent editorial system"
+        ],
+        "features": [
+          "Research & source validation",
+          "Article and visual generation",
+          "LinkedIn & Instagram content",
+          "Quality control & Drive export"
+        ],
+        "tech": [
+          "n8n",
+          "AI Agents",
+          "Google Drive",
+          "LinkedIn",
+          "Instagram"
+        ]
       },
       {
         "number": "04",
-        "name": "HEL Dental Center",
-        "type": "Showcase website for a dental practice",
-        "description": "A professional website built for a dental practice in Casablanca, with a clear presentation of the dentist, available treatments and quick contact options.",
-        "badge": "Client project",
-        "imageAlts": ["Homepage of the HEL Dental Center website", "Services page of the HEL Dental Center website"],
-        "features": ["Responsive homepage", "Practice presentation", "Detailed dental services", "Blog, contact & appointments"],
-        "tech": ["WordPress", "Elementor", "Responsive Design", "SEO"]
+        "name": "SAFUHAR",
+        "type": "Website · Automotive services",
+        "description": "A business website for SAFUHAR, an automotive maintenance and repair company in Ksar El Kebir. Services, oils and quote requests come together in one clear journey.",
+        "badge": "Business website",
+        "imageAlts": [
+          "SAFUHAR website showing automotive services, oils and quote requests"
+        ],
+        "features": [
+          "Diagnostics & maintenance",
+          "Mechanics & bodywork",
+          "Oils & lubricants",
+          "Quotes & contact"
+        ],
+        "tech": [
+          "Web design",
+          "UX / UI"
+        ]
       }
     ]
   },
@@ -157,16 +297,34 @@
     "diplomaPreview": "Diploma preview",
     "closeDiploma": "Close diploma",
     "items": [
-      { "degree": "Bachelor’s Degree in Software Engineering and Information Systems", "school": "ENSA Kenitra", "location": "Kenitra, Morocco", "date": "Oct. 2024 — Aug. 2025" },
-      { "degree": "Specialized Technician Diploma in Full-Stack Web Development", "school": "NTIC Rabat", "location": "Rabat, Morocco", "date": "Sept. 2022 — Aug. 2024" }
+      {
+        "degree": "Bachelor’s Degree in Software Engineering and Information Systems",
+        "school": "ENSA Kenitra",
+        "location": "Kenitra, Morocco",
+        "date": "Oct. 2024 — Aug. 2025"
+      },
+      {
+        "degree": "Specialized Technician Diploma in Full-Stack Web Development",
+        "school": "NTIC Rabat",
+        "location": "Rabat, Morocco",
+        "date": "Sept. 2022 — Aug. 2024"
+      }
     ]
   },
   "certifications": {
     "label": "Certifications",
     "title": "Learn, deepen, evolve.",
     "items": [
-      { "name": "Introduction to Cybersecurity", "issuer": "Cisco", "tag": "Cybersecurity" },
-      { "name": "Preparatory Course for Computer Science", "issuer": "Virtual University of Bavaria", "tag": "Computer Science" }
+      {
+        "name": "Introduction to Cybersecurity",
+        "issuer": "Cisco",
+        "tag": "Cybersecurity"
+      },
+      {
+        "name": "Preparatory Course for Computer Science",
+        "issuer": "Virtual University of Bavaria",
+        "tag": "Computer Science"
+      }
     ]
   },
   "languages": {
@@ -174,15 +332,34 @@
     "title": "Communicating beyond code.",
     "description": "A multilingual profile, comfortable in varied collaboration settings.",
     "items": [
-      { "name": "Arabic", "level": "Native", "value": 100 },
-      { "name": "English", "level": "B2 · Upper intermediate", "value": 75 },
-      { "name": "German", "level": "B1 · Intermediate", "value": 58 },
-      { "name": "French", "level": "A2 · Elementary", "value": 40 }
+      {
+        "name": "Arabic",
+        "level": "Native",
+        "value": 100
+      },
+      {
+        "name": "English",
+        "level": "B2 · Upper intermediate",
+        "value": 75
+      },
+      {
+        "name": "German",
+        "level": "B1 · Intermediate",
+        "value": 58
+      },
+      {
+        "name": "French",
+        "level": "A2 · Elementary",
+        "value": 40
+      }
     ]
   },
   "contact": {
     "label": "Contact",
-    "title": "Let’s build something useful.",
+    "title": "Let’s build\nwhat’s next.",
+    "mailCta": "Let’s talk about your project",
+    "formTitle": "Tell me about it",
+    "formHint": "A few words are enough to get started.",
     "description": "An opportunity, a product to build, or simply an idea to discuss? Send me a message — I’ll be happy to get back to you.",
     "detailsTitle": "Contact details",
     "location": "Rabat, Morocco",
@@ -202,6 +379,14 @@
       "submit": "Send message",
       "privacy": "Your information is only used to reply to your message."
     }
+  },
+  "ui": {
+    "skipToContent": "Skip to content",
+    "navigation": "Main navigation",
+    "mobileNavigation": "Mobile navigation",
+    "socialLinks": "Professional links",
+    "folioIndex": "Index — 09 chapters",
+    "sectionLabel": "Chapter"
   },
   "footer": {
     "tagline": "Design with clarity. Build with care.",

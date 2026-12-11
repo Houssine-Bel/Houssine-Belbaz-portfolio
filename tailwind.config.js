@@ -4,20 +4,17 @@ export default {
   theme: {
     extend: {
       colors: {
-        ink: "#05080e",
-        surface: "#0b111c",
-        accent: "#83caff",
-        muted: "#9aa6b8",
+        ink: "var(--ink)",
+        accent: "var(--accent)",
+        muted: "var(--muted)",
+        paper: "var(--paper)",
       },
       fontFamily: {
-        sans: ["Inter", "sans-serif"],
-        display: ["Space Grotesk", "sans-serif"],
+        sans: ["var(--font-body)"],
+        display: ["var(--font-display)"],
       },
-      boxShadow: {
-        glow: "0 0 45px rgba(94, 184, 255, 0.14)",
-      },
-      backgroundImage: {
-        grid: "linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px)",
+      transitionTimingFunction: {
+        exhibition: "var(--ease)",
       },
     },
   },

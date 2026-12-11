@@ -37,10 +37,22 @@
     "visualData": "Données fiables",
     "visualAutomation": "Flux automatisés",
     "stats": [
-      { "value": "4", "label": "projets principaux" },
-      { "value": "3", "label": "couches maîtrisées" },
-      { "value": "100%", "label": "orienté solution" }
-    ]
+      {
+        "value": "4",
+        "label": "projets principaux"
+      },
+      {
+        "value": "3",
+        "label": "couches maîtrisées"
+      },
+      {
+        "value": "100%",
+        "label": "orienté solution"
+      }
+    ],
+    "cyberPortrait": "Mode cyber",
+    "portraitHint": "Défilez pour changer de perspective",
+    "realPortrait": "Portrait"
   },
   "about": {
     "label": "À propos",
@@ -48,9 +60,21 @@
     "description": "Développeur Full-Stack orienté résultats, je construis et maintiens des applications qui simplifient les opérations quotidiennes. Mon approche relie une interface claire, une architecture back-end solide et des données bien structurées.",
     "body": "À l’aise dans les environnements Agile/Scrum, je collabore avec les équipes pour analyser les besoins, livrer les fonctionnalités utiles et améliorer la stabilité des produits en continu.",
     "cards": [
-      { "number": "01", "title": "Produit", "description": "Transformer un besoin métier en parcours simple et fonctionnel." },
-      { "number": "02", "title": "Ingénierie", "description": "Développer des interfaces, API et modèles de données maintenables." },
-      { "number": "03", "title": "Livraison", "description": "Automatiser, tester et déployer avec une attention constante à la qualité." }
+      {
+        "number": "01",
+        "title": "Produit",
+        "description": "Transformer un besoin métier en parcours simple et fonctionnel."
+      },
+      {
+        "number": "02",
+        "title": "Ingénierie",
+        "description": "Développer des interfaces, API et modèles de données maintenables."
+      },
+      {
+        "number": "03",
+        "title": "Livraison",
+        "description": "Automatiser, tester et déployer avec une attention constante à la qualité."
+      }
     ]
   },
   "skills": {
@@ -58,12 +82,79 @@
     "title": "Les technologies derrière des produits complets.",
     "description": "Un socle technique couvrant l’ensemble du cycle de développement, de l’expérience utilisateur au déploiement.",
     "groups": [
-      { "key": "frontend", "title": "Front-end", "description": "Interfaces modernes et responsives", "items": ["React.js", "JavaScript ES6+", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap"] },
-      { "key": "backend", "title": "Back-end", "description": "Services fiables et API structurées", "items": ["PHP", "Laravel", "Node.js", "Express.js", "Java", "Spring Boot", "API REST"] },
-      { "key": "database", "title": "Bases de données", "description": "Données structurées et requêtes rapides", "items": ["MySQL", "Gestion BDD", "Optimisation des requêtes"] },
-      { "key": "devops", "title": "DevOps & outils", "description": "Un workflow de livraison maîtrisé", "items": ["Git", "Docker", "CI/CD", "Postman", "Cloudflare", "Gestion de domaines"] },
-      { "key": "automation", "title": "Automatisation & Web", "description": "Des opérations plus fluides", "items": ["n8n", "WordPress", "Elementor", "Google Analytics 4", "SEO"] },
-      { "key": "methods", "title": "Méthodes", "description": "Une collaboration efficace", "items": ["Agile / Scrum", "Résolution de problèmes", "Collaboration", "Adaptabilité"] }
+      {
+        "key": "frontend",
+        "title": "Front-end",
+        "description": "Interfaces modernes et responsives",
+        "items": [
+          "React.js",
+          "JavaScript ES6+",
+          "HTML5",
+          "CSS3",
+          "Tailwind CSS",
+          "Bootstrap"
+        ]
+      },
+      {
+        "key": "backend",
+        "title": "Back-end",
+        "description": "Services fiables et API structurées",
+        "items": [
+          "PHP",
+          "Laravel",
+          "Node.js",
+          "Express.js",
+          "Java",
+          "Spring Boot",
+          "API REST"
+        ]
+      },
+      {
+        "key": "database",
+        "title": "Bases de données",
+        "description": "Données structurées et requêtes rapides",
+        "items": [
+          "MySQL",
+          "Gestion BDD",
+          "Optimisation des requêtes"
+        ]
+      },
+      {
+        "key": "devops",
+        "title": "DevOps & outils",
+        "description": "Un workflow de livraison maîtrisé",
+        "items": [
+          "Git",
+          "Docker",
+          "CI/CD",
+          "Postman",
+          "Cloudflare",
+          "Gestion de domaines"
+        ]
+      },
+      {
+        "key": "automation",
+        "title": "Automatisation & Web",
+        "description": "Des opérations plus fluides",
+        "items": [
+          "n8n",
+          "WordPress",
+          "Elementor",
+          "Google Analytics 4",
+          "SEO"
+        ]
+      },
+      {
+        "key": "methods",
+        "title": "Méthodes",
+        "description": "Une collaboration efficace",
+        "items": [
+          "Agile / Scrum",
+          "Résolution de problèmes",
+          "Collaboration",
+          "Adaptabilité"
+        ]
+      }
     ]
   },
   "experience": {
@@ -114,9 +205,22 @@
         "type": "Gestion commerciale & opportunités",
         "description": "Une plateforme CRM qui centralise le suivi commercial et les échanges utilisateurs dans une expérience cohérente.",
         "badge": "Produit professionnel",
-        "imageAlts": ["Tableau de bord commercial de la plateforme ARZ CRM", "Module de messagerie WhatsApp sécurisé de la plateforme ARZ CRM"],
-        "features": ["Dashboard décisionnel", "Pipeline commercial", "Messagerie & chatbot", "Pages de suivi d’activité"],
-        "tech": ["React.js", "Laravel", "Express.js", "MySQL"]
+        "imageAlts": [
+          "Tableau de bord commercial de la plateforme ARZ CRM",
+          "Module de messagerie WhatsApp sécurisé de la plateforme ARZ CRM"
+        ],
+        "features": [
+          "Dashboard décisionnel",
+          "Pipeline commercial",
+          "Messagerie & chatbot",
+          "Pages de suivi d’activité"
+        ],
+        "tech": [
+          "React.js",
+          "Laravel",
+          "Express.js",
+          "MySQL"
+        ]
       },
       {
         "number": "02",
@@ -124,9 +228,21 @@
         "type": "Opérations internes & équipes",
         "description": "Un espace de travail interne qui réunit les tâches, la communication et les opérations quotidiennes de l’entreprise.",
         "badge": "Produit professionnel",
-        "imageAlts": ["Centre de pilotage de la plateforme interne Think OS"],
-        "features": ["Attribution & suivi des tâches", "Messagerie & chatbot", "Gestion des ressources humaines", "Calendrier partagé"],
-        "tech": ["React.js", "Laravel", "Express.js", "MySQL"]
+        "imageAlts": [
+          "Centre de pilotage de la plateforme interne Think OS"
+        ],
+        "features": [
+          "Attribution & suivi des tâches",
+          "Messagerie & chatbot",
+          "Gestion des ressources humaines",
+          "Calendrier partagé"
+        ],
+        "tech": [
+          "React.js",
+          "Laravel",
+          "Express.js",
+          "MySQL"
+        ]
       },
       {
         "number": "03",
@@ -134,19 +250,43 @@
         "type": "Agent éditorial & automatisation",
         "description": "Un agent IA orchestré avec n8n qui transforme un brief en pack de contenu complet, depuis la recherche jusqu’au contrôle qualité et au stockage dans Google Drive.",
         "badge": "Agent IA",
-        "imageAlts": ["Architecture complète du workflow AI Content Agent", "Liste des workflows n8n de l’agent éditorial AI Content Agent"],
-        "features": ["Recherche & validation des sources", "Génération d’articles et de visuels", "Contenu LinkedIn & Instagram", "Contrôle qualité & export vers Drive"],
-        "tech": ["n8n", "Agents IA", "Google Drive", "LinkedIn", "Instagram"]
+        "imageAlts": [
+          "Architecture complète du workflow AI Content Agent",
+          "Liste des workflows n8n de l’agent éditorial AI Content Agent"
+        ],
+        "features": [
+          "Recherche & validation des sources",
+          "Génération d’articles et de visuels",
+          "Contenu LinkedIn & Instagram",
+          "Contrôle qualité & export vers Drive"
+        ],
+        "tech": [
+          "n8n",
+          "Agents IA",
+          "Google Drive",
+          "LinkedIn",
+          "Instagram"
+        ]
       },
       {
         "number": "04",
-        "name": "Centre Dentaire HEL",
-        "type": "Site vitrine pour cabinet dentaire",
-        "description": "Un site web professionnel conçu pour un cabinet dentaire à Casablanca, avec une présentation claire du praticien, des soins proposés et des moyens de contact rapides.",
-        "badge": "Projet client",
-        "imageAlts": ["Page d’accueil du site web Centre Dentaire HEL", "Page des services du site web Centre Dentaire HEL"],
-        "features": ["Accueil responsive", "Présentation du cabinet", "Services dentaires détaillés", "Blog, contact & rendez-vous"],
-        "tech": ["WordPress", "Elementor", "Responsive Design", "SEO"]
+        "name": "SAFUHAR",
+        "type": "Site web · Services automobiles",
+        "description": "Un site vitrine pour SAFUHAR, spécialiste de l’entretien et de la réparation automobile à Ksar El Kébir. Services, huiles et demande de devis réunis dans un parcours clair.",
+        "badge": "Site vitrine",
+        "imageAlts": [
+          "Site web SAFUHAR : accueil, services automobiles, huiles et demande de devis"
+        ],
+        "features": [
+          "Diagnostic & entretien",
+          "Mécanique & carrosserie",
+          "Huiles & lubrifiants",
+          "Devis & contact"
+        ],
+        "tech": [
+          "Design web",
+          "UX / UI"
+        ]
       }
     ]
   },
@@ -157,16 +297,34 @@
     "diplomaPreview": "Aperçu du diplôme",
     "closeDiploma": "Fermer le diplôme",
     "items": [
-      { "degree": "Licence en Ingénierie Logicielle et Systèmes d’Information", "school": "ENSA Kénitra", "location": "Kénitra, Maroc", "date": "Oct. 2024 — Août 2025" },
-      { "degree": "Diplôme de Technicien Spécialisé en Développement Web Full-Stack", "school": "NTIC Rabat", "location": "Rabat, Maroc", "date": "Sept. 2022 — Août 2024" }
+      {
+        "degree": "Licence en Ingénierie Logicielle et Systèmes d’Information",
+        "school": "ENSA Kénitra",
+        "location": "Kénitra, Maroc",
+        "date": "Oct. 2024 — Août 2025"
+      },
+      {
+        "degree": "Diplôme de Technicien Spécialisé en Développement Web Full-Stack",
+        "school": "NTIC Rabat",
+        "location": "Rabat, Maroc",
+        "date": "Sept. 2022 — Août 2024"
+      }
     ]
   },
   "certifications": {
     "label": "Certifications",
     "title": "Apprendre, approfondir, évoluer.",
     "items": [
-      { "name": "Introduction to Cybersecurity", "issuer": "Cisco", "tag": "Cybersécurité" },
-      { "name": "Preparatory Course for Computer Science", "issuer": "Université Virtuelle de Bavière", "tag": "Informatique" }
+      {
+        "name": "Introduction to Cybersecurity",
+        "issuer": "Cisco",
+        "tag": "Cybersécurité"
+      },
+      {
+        "name": "Preparatory Course for Computer Science",
+        "issuer": "Université Virtuelle de Bavière",
+        "tag": "Informatique"
+      }
     ]
   },
   "languages": {
@@ -174,15 +332,34 @@
     "title": "Communiquer au-delà du code.",
     "description": "Un profil multilingue, à l’aise dans des contextes de collaboration variés.",
     "items": [
-      { "name": "Arabe", "level": "Langue maternelle", "value": 100 },
-      { "name": "Anglais", "level": "B2 · Intermédiaire avancé", "value": 75 },
-      { "name": "Allemand", "level": "B1 · Intermédiaire", "value": 58 },
-      { "name": "Français", "level": "A2 · Élémentaire", "value": 40 }
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle",
+        "value": 100
+      },
+      {
+        "name": "Anglais",
+        "level": "B2 · Intermédiaire avancé",
+        "value": 75
+      },
+      {
+        "name": "Allemand",
+        "level": "B1 · Intermédiaire",
+        "value": 58
+      },
+      {
+        "name": "Français",
+        "level": "A2 · Élémentaire",
+        "value": 40
+      }
     ]
   },
   "contact": {
     "label": "Contact",
-    "title": "Construisons quelque chose d’utile.",
+    "title": "Construisons\nla suite.",
+    "mailCta": "Parlons de votre projet",
+    "formTitle": "Écrivez-moi",
+    "formHint": "Quelques mots suffisent pour commencer.",
     "description": "Une opportunité, un produit à développer ou simplement une idée à échanger ? Écrivez-moi, je vous répondrai avec plaisir.",
     "detailsTitle": "Coordonnées",
     "location": "Rabat, Maroc",
@@ -202,6 +379,14 @@
       "submit": "Envoyer le message",
       "privacy": "Vos informations sont uniquement utilisées pour vous répondre."
     }
+  },
+  "ui": {
+    "skipToContent": "Aller au contenu",
+    "navigation": "Navigation principale",
+    "mobileNavigation": "Navigation mobile",
+    "socialLinks": "Liens professionnels",
+    "folioIndex": "Index — 09 chapitres",
+    "sectionLabel": "Chapitre"
   },
   "footer": {
     "tagline": "Concevoir avec clarté. Développer avec exigence.",

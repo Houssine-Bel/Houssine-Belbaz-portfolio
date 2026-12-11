@@ -1,19 +1,12 @@
-import { motion, useScroll, useSpring } from "framer-motion";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
-import About from "./components/About";
-import AmbientBackground from "./components/AmbientBackground";
-import Certifications from "./components/Certifications";
-import Contact from "./components/Contact";
-import CustomCursor from "./components/CustomCursor";
-import Education from "./components/Education";
-import Experience from "./components/Experience";
-import Footer from "./components/Footer";
-import Header from "./components/Header";
-import Hero from "./components/Hero";
-import Languages from "./components/Languages";
-import Projects from "./components/Projects";
-import Skills from "./components/Skills";
+import Header from "./exhibition/Header";
+import Hero from "./exhibition/Hero";
+import SelectedWork from "./exhibition/SelectedWork";
+import { AboutAndExpertise, Background } from "./exhibition/Profile";
+import Contact from "./exhibition/Contact";
+import ScrollEngine from "./exhibition/ScrollEngine";
+import type { Language } from "./exhibition/copy";
 
 function updateMeta(name: string, content: string, property = false) {
   const attribute = property ? "property" : "name";
@@ -29,9 +22,6 @@ function updateMeta(name: string, content: string, property = false) {
 export default function App() {
   const { t, i18n } = useTranslation();
   const [language, setLanguage] = useState(i18n.resolvedLanguage ?? "fr");
-  const [switching, setSwitching] = useState(false);
-  const { scrollYProgress } = useScroll();
-  const progress = useSpring(scrollYProgress, { stiffness: 120, damping: 28, mass: 0.3 });
   const isRtl = language === "ar";
 
   useEffect(() => {
@@ -52,40 +42,25 @@ export default function App() {
     updateMeta("twitter:image", socialImage);
   }, [isRtl, language, t]);
 
-  const handleLanguageChange = (nextLanguage: string) => {
-    if (nextLanguage === language || switching) return;
-    setSwitching(true);
-    window.setTimeout(async () => {
-      await i18n.changeLanguage(nextLanguage);
-      localStorage.setItem("portfolio-language", nextLanguage);
-      setLanguage(nextLanguage);
-      window.setTimeout(() => setSwitching(false), 30);
-    }, 200);
+  const handleLanguageChange = async (nextLanguage: Language) => {
+    if (nextLanguage === language) return;
+    document.documentElement.lang = nextLanguage;
+    document.documentElement.dir = nextLanguage === "ar" ? "rtl" : "ltr";
+    await i18n.changeLanguage(nextLanguage);
+    localStorage.setItem("portfolio-language", nextLanguage);
+    setLanguage(nextLanguage);
   };
 
   return (
-    <>
-      <motion.div
-        className="fixed inset-x-0 top-0 z-[80] h-0.5 origin-left bg-accent shadow-[0_0_12px_rgba(94,184,255,.7)] rtl:origin-right"
-        style={{ scaleX: progress }}
-      />
-      <AmbientBackground rtl={isRtl} />
-      <CustomCursor />
-      <motion.div animate={{ opacity: switching ? 0 : 1 }} transition={{ duration: 0.2 }}>
-        <Header language={language} onLanguageChange={handleLanguageChange} />
-        <main>
-          <Hero />
-          <About />
-          <Skills />
-          <Experience />
-          <Projects />
-          <Education />
-          <Certifications />
-          <Languages />
-          <Contact />
-        </main>
-        <Footer />
-      </motion.div>
-    </>
+    <ScrollEngine locale={language}>
+      <Header changeLanguage={handleLanguageChange} />
+      <main id="main-content" tabIndex={-1}>
+        <Hero />
+        <SelectedWork />
+        <AboutAndExpertise />
+        <Background />
+        <Contact />
+      </main>
+    </ScrollEngine>
   );
 }
