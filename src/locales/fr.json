@@ -38,7 +38,7 @@
     "visualAutomation": "Flux automatisés",
     "stats": [
       {
-        "value": "4",
+        "value": "6",
         "label": "projets principaux"
       },
       {
@@ -191,7 +191,7 @@
   "projects": {
     "label": "Projets sélectionnés",
     "title": "Des plateformes pensées pour le travail réel.",
-    "description": "Quatre solutions professionnelles conçues pour centraliser l’information, accélérer la collaboration et créer des expériences web utiles.",
+    "description": "Six réalisations : sites web, plateformes métiers et automatisations conçues pour des besoins concrets.",
     "viewPreview": "Agrandir l’aperçu",
     "closePreview": "Fermer l’aperçu",
     "showImage": "Afficher l’image {{number}}",
@@ -201,35 +201,37 @@
     "items": [
       {
         "number": "01",
-        "name": "ARZ CRM",
-        "type": "Gestion commerciale & opportunités",
-        "description": "Une plateforme CRM qui centralise le suivi commercial et les échanges utilisateurs dans une expérience cohérente.",
-        "badge": "Produit professionnel",
+        "slug": "madarstop",
+        "name": "MadarStop",
+        "type": "Transport scolaire",
+        "description": "Une présence web pour présenter une solution de transport scolaire et guider les établissements vers une démonstration.",
+        "badge": "Site web",
+        "kind": "website",
         "imageAlts": [
-          "Tableau de bord commercial de la plateforme ARZ CRM",
-          "Module de messagerie WhatsApp sécurisé de la plateforme ARZ CRM"
+          "MadarStop — Accueil du site",
+          "MadarStop — Présentation de la solution"
         ],
         "features": [
-          "Dashboard décisionnel",
-          "Pipeline commercial",
-          "Messagerie & chatbot",
-          "Pages de suivi d’activité"
+          "Présentation de la solution",
+          "Parcours de demande de démonstration"
         ],
         "tech": [
-          "React.js",
-          "Laravel",
-          "Express.js",
-          "MySQL"
+          "Web design",
+          "Development",
+          "Responsive"
         ]
       },
       {
         "number": "02",
+        "slug": "think-os",
         "name": "Think OS",
-        "type": "Opérations internes & équipes",
-        "description": "Un espace de travail interne qui réunit les tâches, la communication et les opérations quotidiennes de l’entreprise.",
-        "badge": "Produit professionnel",
+        "type": "Opérations & CRM",
+        "description": "Un espace de travail qui relie les tâches d’équipe, le suivi commercial et les opérations quotidiennes.",
+        "badge": "Application métier",
+        "kind": "application",
         "imageAlts": [
-          "Centre de pilotage de la plateforme interne Think OS"
+          "Think OS — Organisation des tâches",
+          "Think OS — CRM Pro · Suivi commercial"
         ],
         "features": [
           "Attribution & suivi des tâches",
@@ -238,21 +240,92 @@
           "Calendrier partagé"
         ],
         "tech": [
-          "React.js",
+          "React",
           "Laravel",
-          "Express.js",
+          "Express",
           "MySQL"
         ]
       },
       {
         "number": "03",
-        "name": "AI Content Agent",
-        "type": "Agent éditorial & automatisation",
-        "description": "Un agent IA orchestré avec n8n qui transforme un brief en pack de contenu complet, depuis la recherche jusqu’au contrôle qualité et au stockage dans Google Drive.",
-        "badge": "Agent IA",
+        "slug": "eso",
+        "name": "ESO",
+        "type": "Enseignement supérieur",
+        "description": "Un site pour découvrir les formations de l’École Supérieure d’Optique Appliquée et du Paramédical et accéder au parcours d’admission.",
+        "badge": "Site web",
+        "kind": "website",
         "imageAlts": [
-          "Architecture complète du workflow AI Content Agent",
-          "Liste des workflows n8n de l’agent éditorial AI Content Agent"
+          "ESO — Un premier regard sur l’école"
+        ],
+        "features": [
+          "Présentation des formations",
+          "Parcours d’admission"
+        ],
+        "tech": [
+          "Web design",
+          "Development",
+          "Responsive"
+        ]
+      },
+      {
+        "number": "04",
+        "slug": "arz",
+        "name": "ARZ CRM",
+        "type": "Gestion commerciale",
+        "description": "Une plateforme CRM pour centraliser les opportunités, le pipeline commercial et les communications.",
+        "badge": "Application métier",
+        "kind": "application",
+        "imageAlts": [
+          "ARZ CRM — Pilotage commercial"
+        ],
+        "features": [
+          "Dashboard décisionnel",
+          "Pipeline commercial",
+          "Messagerie & chatbot",
+          "Pages de suivi d’activité"
+        ],
+        "tech": [
+          "React",
+          "Laravel",
+          "Express",
+          "MySQL"
+        ]
+      },
+      {
+        "number": "05",
+        "slug": "safuhar",
+        "name": "SAFUHAR",
+        "type": "Services automobiles",
+        "description": "Un site vitrine qui présente les services automobiles de SAFUHAR et facilite les demandes de devis et de contact.",
+        "badge": "Site web",
+        "kind": "website",
+        "imageAlts": [
+          "SAFUHAR — L’expertise automobile en ligne"
+        ],
+        "features": [
+          "Diagnostic & entretien",
+          "Mécanique & carrosserie",
+          "Huiles & lubrifiants",
+          "Devis & contact"
+        ],
+        "tech": [
+          "Web design",
+          "Development",
+          "UX / UI"
+        ],
+        "websiteUrl": "https://safuhar.ma/"
+      },
+      {
+        "number": "06",
+        "slug": "ai-content-agent",
+        "name": "AI Content Agent",
+        "type": "Automatisation éditoriale",
+        "description": "Du brief au pack de contenu : un agent n8n qui relie recherche, stratégie, production, contrôle qualité et livraison.",
+        "badge": "Automatisation IA",
+        "kind": "automation",
+        "imageAlts": [
+          "AI Content Agent — Le workflow complet",
+          "AI Content Agent — Les workflows orchestrés"
         ],
         "features": [
           "Recherche & validation des sources",
@@ -262,33 +335,13 @@
         ],
         "tech": [
           "n8n",
-          "Agents IA",
-          "Google Drive",
-          "LinkedIn",
-          "Instagram"
-        ]
-      },
-      {
-        "number": "04",
-        "name": "SAFUHAR",
-        "type": "Site web · Services automobiles",
-        "description": "Un site vitrine pour SAFUHAR, spécialiste de l’entretien et de la réparation automobile à Ksar El Kébir. Services, huiles et demande de devis réunis dans un parcours clair.",
-        "badge": "Site vitrine",
-        "imageAlts": [
-          "Site web SAFUHAR : accueil, services automobiles, huiles et demande de devis"
-        ],
-        "features": [
-          "Diagnostic & entretien",
-          "Mécanique & carrosserie",
-          "Huiles & lubrifiants",
-          "Devis & contact"
-        ],
-        "tech": [
-          "Design web",
-          "UX / UI"
+          "AI agents",
+          "Google Drive"
         ]
       }
-    ]
+    ],
+    "demoData": "Interface avec données de démonstration",
+    "visitWebsite": "Visiter le site"
   },
   "education": {
     "label": "Formation",
@@ -357,9 +410,6 @@
   "contact": {
     "label": "Contact",
     "title": "Construisons\nla suite.",
-    "mailCta": "Parlons de votre projet",
-    "formTitle": "Écrivez-moi",
-    "formHint": "Quelques mots suffisent pour commencer.",
     "description": "Une opportunité, un produit à développer ou simplement une idée à échanger ? Écrivez-moi, je vous répondrai avec plaisir.",
     "detailsTitle": "Coordonnées",
     "location": "Rabat, Maroc",
@@ -378,7 +428,15 @@
       "messagePlaceholder": "Décrivez-moi votre besoin...",
       "submit": "Envoyer le message",
       "privacy": "Vos informations sont uniquement utilisées pour vous répondre."
-    }
+    },
+    "mailCta": "Parlons de votre projet",
+    "formTitle": "Écrivez-moi",
+    "formHint": "Quelques mots suffisent pour commencer."
+  },
+  "footer": {
+    "tagline": "Concevoir avec clarté. Développer avec exigence.",
+    "copyright": "© {{year}} Houssine Belbaz. Tous droits réservés.",
+    "backToTop": "Retour en haut"
   },
   "ui": {
     "skipToContent": "Aller au contenu",
@@ -387,10 +445,5 @@
     "socialLinks": "Liens professionnels",
     "folioIndex": "Index — 09 chapitres",
     "sectionLabel": "Chapitre"
-  },
-  "footer": {
-    "tagline": "Concevoir avec clarté. Développer avec exigence.",
-    "copyright": "© {{year}} Houssine Belbaz. Tous droits réservés.",
-    "backToTop": "Retour en haut"
   }
 }

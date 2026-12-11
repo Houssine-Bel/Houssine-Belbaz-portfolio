@@ -11,7 +11,7 @@ The following supplied screenshots were converted to WebP without redesigning th
 - `public/images/work/eso-home.webp`
 - `public/images/work/safuhar-home.webp`
 
-The two MadarStop images are different supplied views of the same website. Existing AI Content Agent workflow visuals were retained from the previous project assets. No genuine mobile captures were supplied; crops are labeled as details and the media architecture supports later mobile images.
+The two MadarStop images are different supplied views of the same website. Existing AI Content Agent workflow visuals were retained from the previous project assets. No genuine mobile captures were supplied; the restored gallery presents the actual supplied screenshots at their original proportions.
 
 ## Application privacy edits
 

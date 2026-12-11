@@ -1,33 +1,21 @@
-# Houssine Belbaz — Digital exhibition
+# Houssine Belbaz — Portfolio
 
-A personal portfolio built around real websites, business applications and automation work. React 18, TypeScript, Vite, Tailwind CSS, GSAP/ScrollTrigger and Lenis. French, English, German and Arabic/RTL.
+The local portfolio uses the dark blue identity selected by the user: original portrait, animated blue wave, stars and liquid glass sections. React, TypeScript, Vite, Tailwind CSS and Framer Motion; French, English, German and Arabic/RTL.
 
-## Run locally
+## Local development
 
-```bash
-npm install
-npm run dev
-```
+Run npm install, then npm run dev. The existing local server is at http://localhost:5173/.
 
-Open the URL printed by Vite, normally `http://localhost:5173/`.
+Run npm run build for TypeScript and production output, and npm run lint for ESLint.
 
-```bash
-npm run lint
-npm run build
-npm run preview
-```
+## Content and styling
 
-The build includes TypeScript validation and writes `dist/`. Vite serves from `/`. Nothing is deployed by these commands.
+- src/locales/: current biography, experience, education, skills and six real projects in four languages.
+- src/data/projectMedia.ts: real screenshots and intrinsic dimensions. App screenshots use demonstration data.
+- src/components/: restored dark blue presentation and image galleries.
+- src/styles/index.css: original palette and font tokens.
+- src/styles/studio.css, glass.css and upper-glass.css: restored layout and glass treatment.
+- public/images/work/: current supplied screenshots, retained through the restoration.
+- public/cv/ and public/images/diplomas/: original CVs and redacted diplomas.
 
-## Content
-
-- `src/exhibition/projects.ts`: the six project chapters, real screenshots, themes, descriptions and optional website URLs.
-- `src/exhibition/copy.ts`: new interface copy in four languages.
-- `src/locales/`: preserved biographical information, experience, skills, education, certifications, language levels and contact form labels.
-- `public/images/work/`: new website captures and application captures with demonstration data.
-- `public/images/diplomas/`: existing redacted diploma images.
-- `public/cv/`: existing French and English PDFs.
-
-The contact form keeps its existing FormSubmit action. Local verification does not send a message.
-
-See [REBUILD.md](REBUILD.md) for architecture, motion controls, responsive behavior and recovery instructions. See [ASSET-NOTES.md](ASSET-NOTES.md) for screenshot provenance and demonstration data, and [design-qa.md](design-qa.md) for verification.
+See REBUILD.md for restoration details and design-qa.md for the current browser verification. ASSET-NOTES.md documents screenshot provenance.

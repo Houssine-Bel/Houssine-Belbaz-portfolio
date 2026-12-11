@@ -38,7 +38,7 @@
     "visualAutomation": "Automated flows",
     "stats": [
       {
-        "value": "4",
+        "value": "6",
         "label": "featured projects"
       },
       {
@@ -191,7 +191,7 @@
   "projects": {
     "label": "Selected projects",
     "title": "Platforms designed for real work.",
-    "description": "Four professional solutions designed to centralize information, speed up collaboration and create useful web experiences.",
+    "description": "Six projects: websites, business platforms and automations built for practical needs.",
     "viewPreview": "Enlarge preview",
     "closePreview": "Close preview",
     "showImage": "Show image {{number}}",
@@ -201,35 +201,37 @@
     "items": [
       {
         "number": "01",
-        "name": "ARZ CRM",
-        "type": "Sales & opportunity management",
-        "description": "A CRM platform that brings sales tracking and user communication together in one coherent experience.",
-        "badge": "Professional product",
+        "slug": "madarstop",
+        "name": "MadarStop",
+        "type": "School transport",
+        "description": "A website that presents a school transport solution and guides schools toward a demonstration.",
+        "badge": "Website",
+        "kind": "website",
         "imageAlts": [
-          "Sales dashboard of the ARZ CRM platform",
-          "Secure WhatsApp messaging module of the ARZ CRM platform"
+          "MadarStop — Website homepage",
+          "MadarStop — The solution, presented"
         ],
         "features": [
-          "Decision dashboard",
-          "Sales pipeline",
-          "Messaging & chatbot",
-          "Activity tracking pages"
+          "Solution presentation",
+          "Demo request journey"
         ],
         "tech": [
-          "React.js",
-          "Laravel",
-          "Express.js",
-          "MySQL"
+          "Web design",
+          "Development",
+          "Responsive"
         ]
       },
       {
         "number": "02",
+        "slug": "think-os",
         "name": "Think OS",
-        "type": "Internal operations & teams",
-        "description": "An internal workspace that brings together tasks, communication and day-to-day company operations.",
-        "badge": "Professional product",
+        "type": "Operations & CRM",
+        "description": "A workspace connecting team tasks, commercial tracking and everyday operations.",
+        "badge": "Business application",
+        "kind": "application",
         "imageAlts": [
-          "Operations dashboard of the Think OS internal platform"
+          "Think OS — Organizing the work",
+          "Think OS — CRM Pro · Commercial tracking"
         ],
         "features": [
           "Task assignment & tracking",
@@ -238,44 +240,67 @@
           "Shared calendar"
         ],
         "tech": [
-          "React.js",
+          "React",
           "Laravel",
-          "Express.js",
+          "Express",
           "MySQL"
         ]
       },
       {
         "number": "03",
-        "name": "AI Content Agent",
-        "type": "Editorial agent & automation",
-        "description": "An AI agent orchestrated with n8n that turns a brief into a complete content pack, from research through quality control and delivery to Google Drive.",
-        "badge": "AI agent",
+        "slug": "eso",
+        "name": "ESO",
+        "type": "Higher education",
+        "description": "A website to discover the school’s applied optics and paramedical courses and reach the admissions journey.",
+        "badge": "Website",
+        "kind": "website",
         "imageAlts": [
-          "Complete AI Content Agent workflow architecture",
-          "List of n8n workflows powering the AI Content Agent editorial system"
+          "ESO — A first look at the school"
         ],
         "features": [
-          "Research & source validation",
-          "Article and visual generation",
-          "LinkedIn & Instagram content",
-          "Quality control & Drive export"
+          "Course presentation",
+          "Admissions journey"
         ],
         "tech": [
-          "n8n",
-          "AI Agents",
-          "Google Drive",
-          "LinkedIn",
-          "Instagram"
+          "Web design",
+          "Development",
+          "Responsive"
         ]
       },
       {
         "number": "04",
-        "name": "SAFUHAR",
-        "type": "Website · Automotive services",
-        "description": "A business website for SAFUHAR, an automotive maintenance and repair company in Ksar El Kebir. Services, oils and quote requests come together in one clear journey.",
-        "badge": "Business website",
+        "slug": "arz",
+        "name": "ARZ CRM",
+        "type": "Sales management",
+        "description": "A CRM platform bringing opportunities, the sales pipeline and communications together.",
+        "badge": "Business application",
+        "kind": "application",
         "imageAlts": [
-          "SAFUHAR website showing automotive services, oils and quote requests"
+          "ARZ CRM — Sales overview"
+        ],
+        "features": [
+          "Decision dashboard",
+          "Sales pipeline",
+          "Messaging & chatbot",
+          "Activity tracking pages"
+        ],
+        "tech": [
+          "React",
+          "Laravel",
+          "Express",
+          "MySQL"
+        ]
+      },
+      {
+        "number": "05",
+        "slug": "safuhar",
+        "name": "SAFUHAR",
+        "type": "Automotive services",
+        "description": "A website presenting SAFUHAR’s automotive services and making quote and contact requests easier.",
+        "badge": "Website",
+        "kind": "website",
+        "imageAlts": [
+          "SAFUHAR — Automotive expertise, online"
         ],
         "features": [
           "Diagnostics & maintenance",
@@ -285,10 +310,38 @@
         ],
         "tech": [
           "Web design",
+          "Development",
           "UX / UI"
+        ],
+        "websiteUrl": "https://safuhar.ma/"
+      },
+      {
+        "number": "06",
+        "slug": "ai-content-agent",
+        "name": "AI Content Agent",
+        "type": "Editorial automation",
+        "description": "From brief to content pack: an n8n agent connecting research, strategy, production, quality checks and delivery.",
+        "badge": "AI automation",
+        "kind": "automation",
+        "imageAlts": [
+          "AI Content Agent — The complete workflow",
+          "AI Content Agent — The orchestrated workflows"
+        ],
+        "features": [
+          "Research & source validation",
+          "Article and visual generation",
+          "LinkedIn & Instagram content",
+          "Quality control & Drive export"
+        ],
+        "tech": [
+          "n8n",
+          "AI agents",
+          "Google Drive"
         ]
       }
-    ]
+    ],
+    "demoData": "Interface with demonstration data",
+    "visitWebsite": "Visit website"
   },
   "education": {
     "label": "Education",
@@ -357,9 +410,6 @@
   "contact": {
     "label": "Contact",
     "title": "Let’s build\nwhat’s next.",
-    "mailCta": "Let’s talk about your project",
-    "formTitle": "Tell me about it",
-    "formHint": "A few words are enough to get started.",
     "description": "An opportunity, a product to build, or simply an idea to discuss? Send me a message — I’ll be happy to get back to you.",
     "detailsTitle": "Contact details",
     "location": "Rabat, Morocco",
@@ -378,7 +428,15 @@
       "messagePlaceholder": "Tell me about what you need...",
       "submit": "Send message",
       "privacy": "Your information is only used to reply to your message."
-    }
+    },
+    "mailCta": "Let’s talk about your project",
+    "formTitle": "Tell me about it",
+    "formHint": "A few words are enough to get started."
+  },
+  "footer": {
+    "tagline": "Design with clarity. Build with care.",
+    "copyright": "© {{year}} Houssine Belbaz. All rights reserved.",
+    "backToTop": "Back to top"
   },
   "ui": {
     "skipToContent": "Skip to content",
@@ -387,10 +445,5 @@
     "socialLinks": "Professional links",
     "folioIndex": "Index — 09 chapters",
     "sectionLabel": "Chapter"
-  },
-  "footer": {
-    "tagline": "Design with clarity. Build with care.",
-    "copyright": "© {{year}} Houssine Belbaz. All rights reserved.",
-    "backToTop": "Back to top"
   }
 }

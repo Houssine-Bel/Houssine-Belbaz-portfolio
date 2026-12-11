@@ -26,6 +26,9 @@ export type ExperienceItem = {
 };
 
 export type ProjectItem = {
+  slug: string;
+  kind: "website" | "application" | "automation";
+  websiteUrl?: string;
   number: string;
   name: string;
   type: string;

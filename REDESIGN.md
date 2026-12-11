@@ -1,5 +1,5 @@
-# Superseded design
+# Current visual direction
 
-The previous redesign is rejected and no longer defines the portfolio's design requirements.
+The user selected the earlier dark blue portfolio with the original portrait, animated blue wave, stars and liquid glass sections.
 
-The current implementation is documented in [REBUILD.md](REBUILD.md). A complete pre-rebuild source/assets recovery copy was created outside this repository before files were replaced. Its location is recorded there.
+See REBUILD.md for the restoration record and design-qa.md for current verification. Previous editorial redesign documentation is preserved in the external checkpoint.
